@@ -1,0 +1,8 @@
+Credit card Fraud is not a new thing in our world today due to the increase of the use of online channels to make money transactions. 
+Instead of performing such transactions physically, a lot of people prefer to perform transactions from the comfort of their homes or from wherever they are. 
+As a result of this, there has been a massive increase in online fraud and this has led to the introduction of fraud detection.
+This project is a model that detects credit card fraud that can be used to solve the problem of online fraud in today’s world.
+It is a deep learning model with the integration of Convolutional Neural Network (CNN). The main objective of the model is to detect online fraud accurately. 
+Machine learning was used as my baseline model and CNN deep learning technique was used for the deep learning model. I used Python for my dataset analysis. 
+This paper covers the overview of a credit card, types of fraud, structure and organization of a credit card transaction, types of credit card fraud detection techniques, building a baseline model using machine learning, and building a model using deep learning that can detect credit card fraud whose accuracy surpasses the baseline model.
+In this paper, I will be discussing the methodologies used in building my models, the Random forest machine learning algorithm to build the baseline model and the Convolutional Neural Network (CNN) deep learning model to build the model for detecting the credit card fraud. I will be using a simulated dataset and also be discussing on how to go about exploring and preparing a dataset for usage in my project work.  
